@@ -5,7 +5,7 @@
       <link name="base_link">
         <pose relative_to="__model__">0 0 0 0 0 1.570796327</pose>
         <inertial>
-          <pose>0 0.1 0.6 0 0 0</pose>
+          <pose>0 -0.1 0.6 0 0 0</pose>
           <mass>45</mass>
           <inertia>
             <ixx>13.84120695</ixx>
